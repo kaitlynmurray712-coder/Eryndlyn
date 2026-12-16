@@ -1,302 +1,92 @@
-item: Suneater Steak and Eggs
-rarity: rare
-tool:  Cook's Utensils
-base: 246, Rare Fish Fillet
-focus: 440, Cut Sunstone
-item1: 8, flesh: aberration cr9-14
-item2: 4, organ: aberration cr9-14
-item3: 5, hide: aberration cr9-14
-
-item: Leather Jerkin +1
-rarity: rare
-tool: leatherworker's tools
-base: 35, Rare Tile
-focus: 302, Cut Jade
-item1: 7, meat: giant cr9-14
-item2: 3, plate: monstrosity cr9-14
-item3: 2, bone: fey cr9-14
-
-item: Mushroom Melange
-rarity: rare
-tool: Cook's Utensils
-base: 126, Rare Fish Fillet
-focus: 16, Cut Agate
-item1: 10, mass: plant cr9-14
-item2: 6, sap: plant cr9-14
-item3: 3, spores: plant cr9-14
-
-item:  Spiked Collar +1
+item: Potion of Dragon's Breath (Uncommon)
 rarity: uncommon 
-tool:  Leatherworker's tools
-base: 20, Durable Cloth
-focus: 15, Platinum Ingot
-item1: 1, plating: construct cr5-8
-item2: 1, hide: beast cr5-8
-
-item: Sunfeather Shroud
-rarity: rare
-tool: weaver's tools
-base: 376, Dreamlily
-focus: 66, Cut Sunstone
-item1: 5, hide: aberration cr9-14
-item2: 7, blood: fey cr9-14
-item3: 3, bone: fey cr9-14
-
-item: Bath Potion
-rarity: common
 tool: alchemist's tools
-base: 76, Common Potion Ingredient
-focus: 15, Cut Topaz
-item1: 4, residue: elemental cr0-4
+base: 217, Uncommon Potion Ingredient
+focus: 317, Cut Sapphire
+item1: 8, meat: dragon cr5-8
+item2: 5, scale: dragon cr5-8
+(from griffon's saddlebag)
 
-item: Animated Inks (Uncommon)
-rarity: uncommon
+item: Potion of Dragon's Breath (Rare)
+rarity: rare 
 tool: alchemist's tools
-base: 196, Common Potion Ingredient
-focus: 11, Cut Topaz
-item1: 2, sap: plant cr5-8
-item2: 6, blood: dragon cr5-8
+base: 881, Rare Potion Ingredient
+focus: 1, Cut Sapphire
+item1: 9, meat: dragon cr9-14
+item2: 4, scale: dragon cr9-14
+item3: 7, horn: dragon cr9-14
 
-item: Animated Inks (Rare)
-rarity: rare
-tool: alchemist's tools
-base: 474, Rare Potion Ingredient
-focus: 482, Cut Opal
-item1: 1, meat: dragon cr9-14
-item2: 8, gland: dragon cr9-14
-item3: 3, essence: undead cr9-14
+item: Adamant Scale
+rarity: Rare
+tool: jeweler's
+base: 874, Adamantine Ingot
+focus: 282, Cut Jade
+item1: 6, scale: dragon cr9-14
+item2: 3, plant: bark cr9-14
+item3: 7, monstrosity: plate cr 9-14
 
-item: Animated Inks (Very Rare)
+item: Potion of Dragon's Breath (Very Rare)
 rarity: very rare
 tool: alchemist's tools
-base: 563, Very Rare Potion Ingredient
-focus: 906, Cut Opal
-item1: 2, horn: dragon cr15-21
+base: 985, Very Rare Potion Ingredient
+focus: 998, Cut Opal
+item1: 5, meat: dragon cr15-21
 item2: 4, heart: dragon cr15-21
-item3: 5, bone: fey cr15-21
-item4: 5, core: plant cr15-21
+item3: 3, scale: dragon cr15-21
+item4: 5, horn: dragon cr15-21
 
-item: Berserker's Mead
-rarity: rare
-tool: brewer's tools
-base: 338, Rare Fish Fillet
-focus: 13, Cut Ruby
-item1: 6, bone: giant cr9-14
-item2: 9, meat: giant cr9-14
-item3: 4, bark: plant cr9-14
+item: Potion of Glacial Resistance
+rarity: rare 
+tool: alchemist's tools
+base: 85, Rare Potion Ingredient
+focus: 436, Cut Sapphire
+item1: 10, essence: elemental cr9-14
+item2: 1, core: elemental cr9-14
+item3: 3, core: ooze cr9-14
 
-item: Bottled Abyss
+item: Potion of Harm
+rarity: rare 
+tool: alchemist's tools
+base: 507, Rare Potion Ingredient
+focus: 811, Cut Jacinth
+item1: 5, flesh: undead cr9-14
+item2: 5, bone: undead cr9-14
+item3: 2, blood: undead cr9-14
+
+item: Potion of Heal
 rarity: very rare
 tool: alchemist's tools
-base: 508, Very Rare Potion Ingredient
-focus: 973, Cut Opal
-item1: 7, flesh: aberration cr15-21
-item2: 1, brain: aberration cr15-21
-item3: 4, flesh: humanoid cr15-21
-item4: 5, organ: monstrosity cr15-21
+base: 404, Very Rare Potion Ingredient
+focus: 1351, Cut Sunstone
+item1: 7, flesh: undead cr15-21
+item2: 8, core: undead cr15-21
+item3: 2, blood: undead cr15-21
+item4: 2, bone: undead cr15-21
 
-item: Daff's Wonderful Draught
-rarity: uncommon 
+item: Potion of Life Sharing
+rarity: rare 
 tool: alchemist's tools
-base: 289, Uncommon Potion Ingredient
-focus: 200, Cut Emerald
-item1: 4, slime: ooze cr5-8
-item2: 8, meat: fey cr5-8
+base: 22, Rare Potion Ingredient
+focus: 450, Cut Moonstone
+item1: 3, flesh: undead cr9-14
+item2: 3, organ: monstrosity cr9-14
+item3: 6, blood: undead cr9-14
 
-item: Defender Honey
-rarity: uncommon 
+item: Potion of Malice
+rarity: rare 
 tool: alchemist's tools
-base: 35, Uncommon Potion Ingredient
-focus: 1, Cut Jacinth
-item1: 1, bone: giant cr5-8
-item2: 1, blood: humanoid cr5-8
+base: 763, Rare Potion Ingredient
+focus: 38, Quicksilver
+item1: 4, slime: ooze cr9-14
+item2: 4, sap: plant cr9-14
+item3: 2, bark: plant cr9-14
 
-item: Dreams Leaves
-rarity: uncommon 
-tool: alchemist's tools
-base: 482, Uncommon Potion Ingredient
-focus: 374, Cut Emerald
-item1: 3, mass: plant cr5-8
-item2: 7, sap: plant cr5-8
-
-item: Elixir of Elemental Spittle
-rarity: rare
-tool: alchemist's tools
-base: 230, Rare Potion Ingredient
-focus: 596, Cut Ruby
-item1: 4, residue: elemental cr9-14
-item2: 9, meat: giant cr9-14
-item3: 2, marrow: giant cr9-14
-
-item: Elixir of Life Protection
-rarity: rare
-tool: alchemist's tools
-base: 905, Rare Potion Ingredient
-focus: 375, Cut Sapphire
-item1: 1, brain: aberration cr9-14
-item2: 5, plating: construct cr9-14
-item3: 6, slime: ooze cr9-14
-
-item: Essence of Rage
-rarity: rare
-tool: alchemist's tools
-base: 808, Rare Potion Ingredient
-focus: 763, Cut Moonstone
-item1: 2, bone: undead cr9-14
-item2: 3, blood: undead cr9-14
-item3: 4, flesh: fiend cr9-14
-
-item: Full Moon Extract
-rarity: uncommon 
-tool: alchemist's tools
-base: 422, Uncommon Potion Ingredient
-focus: 199, Cut Topaz
-item1: 4, gland: monstrosity cr5-8
-item2: 6, flesh: monstrosity cr5-8
-
-item: Gristaline
-rarity: uncommon 
-tool: alchemist's tools
-base: 44, Uncommon Fish Fillet
-focus: 176, Cut Agate
-item1: 7, meat: dragon cr5-8
-item2: 2, gland: monstrosity cr5-8
-
-item: Hogs' Wash
-rarity: rare
-tool: alchemist's tools
-base: 444, Rare Potion Ingredient
-focus: 436, Cut Moonstone
-item1: 5, organ: aberration cr9-14
-item2: 1, brain: aberration cr9-14
-item3: 7, plate: monstrosity cr9-14
-
-item: Honey of Robust Health
-rarity: common 
-tool: alchemist's tools
-base: 39, Common Potion Ingredient
-focus: 18, Cut Topaz
-item1: 8, aberration: flesh cr0-4
-
-item: Honey of the Hearth Fire
-rarity: uncommon 
-tool: alchemist's tools
-base: 423, Uncommon Fish Fillet
-focus: 61, Cut Obsidian
-item1: 6, blood: dragon cr5-8
-item2: 5, essence: fey cr5-8
-
-item: Honey of the Hive Warden
+item: Potion of Near-Death Portent
 rarity: very rare
 tool: alchemist's tools
-base: 79, Very Rare Potion Ingredient
-focus: 352, Cut Sunstone
-item1: 2, marrow: beast cr15-21
-item2: 4, sap: plant cr15-21
-item3: 6, slime: ooze cr15-21
-item4: 8, mass: ooze cr15-21
-
-item: Honey of the Norn-Blessed
-rarity: rare
-tool: alchemist's tools
-base: 756, Rare Potion Ingredient
-focus: 176, Quicksilver
-item1: 3, meat: giant cr9-14
-item2: 5, bone: giant cr9-14
-item3: 1, blood: fey cr9-14
-
-item: Honey of the Sacred Bear
-rarity: rare
-tool: alchemist's tools
-base: 551, Rare Potion Ingredient
-focus: 238, Cut Amethyst
-item1: 6, plate: monstrosity cr9-14
-item2: 2, marrow: beast cr9-14
-item3: 3, flesh: monstrosity cr9-14
-
-item: Honey of the Skald's Tongue
-rarity: rare
-tool: alchemist's tools
-base: 652, Rare Potion Ingredient
-focus: 793, Cut Amethyst
-item1: 10, bone: fey cr9-14
-item2: 3, slime: ooze cr9-14
-item3: 6, meat: fey cr9-14
-
-item: Hunter's Zeal
-rarity: rare
-tool: alchemist's tools
-base: 825, Rare Potion Ingredient
-focus: 273, Cut Jade
-item1: 3, mass: ooze cr9-14
-item2: 7, gear: construct cr9-14
-item3: 2, marrow: beast cr9-14
-
-item: Hydrangea Dragon Antidote
-rarity: rare
-tool: alchemist's tools
-base: 789, Rare Potion Ingredient
-focus: 844, Cut Diamond
-item1: 9, blood: undead cr9-14
-item2: 1, scale: dragon cr9-14
-item3: 4, meat: dragon cr9-14
-
-item: Ichthyosis Mutagen
-rarity: uncommon 
-tool: alchemist's tools
-base: 69, Uncommon Potion Ingredient
-focus: 65, Cut Obsidian
-item1: 4, organ: aberration cr5-8
-item2: 7, chitin: monstrosity cr5-8
-
-item: Kindred Vitae
-rarity: uncommon 
-tool: alchemist's tools
-base: 213, Uncommon Potion Ingredient
-focus: 413, Cut Ruby
-item1: 3, blood: undead cr5-8
-item2: 3, blood: humanoid cr5-8
-
-item: Last Rites Rum
-rarity: uncommon 
-tool: alchemist's tools
-base: 383, Uncommon Potion Ingredient
-focus: 306, Cut Jade
-item1: 6, flesh: undead cr5-8
-item2: 5, bone: undead cr5-8
-
-item: Magebane Poison
-rarity: very rare
-tool: alchemist's tools
-base: 542, Very Rare Potion Ingredient
-focus: 19, Cut Opal
-item1: 1, meat: fey cr15-21
-item2: 2, blood: fiend cr15-21
-item3: 6, core: fiend cr15-21
-item4: 5, organ: fiend cr15-21
-
-item: Orinthogalum Dragon Elixir
-rarity: rare
-tool: alchemist's tools
-base: 280, Rare Potion Ingredient
-focus: 577, Gold Ingot
-item1: 5, horn: dragon cr9-14
-item2: 3, scale: dragon cr9-14
-item3: 8, meat: dragon cr9-14
-
-item: Orinthogalum Dragon Honey
-rarity: rare
-tool: alchemist's tools
-base: 326, Rare Potion Ingredient
-focus: 797, Mizzium Ingot
-item1: 4, horn: dragon cr9-14
-item2: 7, scale: dragon cr9-14
-item3: 10, meat: dragon cr9-14
-
-item: Potion of Dragon's Breath
-rarity: uncommon 
-tool: alchemist's tools
-base: 186, Uncommon Potion Ingredient
-focus: 468, Cut Jacinth
-item1: 10, meat: dragon cr5-8
-item2: 3, scale: dragon cr5-8
+base: 479, Very Rare Potion Ingredient
+focus: 360, Cut Ruby
+item1: 3, core: construct cr15-21
+item2: 7, essence: fey cr15-21
+item3: 5, core: fey cr15-21
+item4: 4, mass: ooze cr15-21
